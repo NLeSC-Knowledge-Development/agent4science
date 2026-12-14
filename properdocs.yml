@@ -53,6 +53,7 @@ nav:
       - Overview: agent101/sandbox.md
       - Docker Sandboxes: agent101/docker-sandbox.md
       - nono: agent101/nono.md
+      - OpenSandbox: agent101/opensandbox.md
   - Tutorials:
     - Run Ollama on SURF Research Cloud: tutorials/ollama-surf.md
   - Demos:
