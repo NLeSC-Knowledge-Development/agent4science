@@ -29,8 +29,9 @@ only reads code.
 
 A sandbox also has costs: more setup, and more disk space and memory.
 
-For an example of a sandbox around the full agent, see
-[Docker Sandboxes](docker-sandbox.md).
+For examples, see [Docker Sandboxes](docker-sandbox.md), a sandbox around the
+full agent, and [nono](nono.md), which can be a sandbox around the agent or
+inside it.
 
 ## Overview of agent sandbox:
 
