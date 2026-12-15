@@ -69,6 +69,17 @@ uv run --with opensandbox python quickstart.py
 To let an agent such as Claude Code use sandboxes as a tool, use the
 [OpenSandbox MCP server](https://github.com/opensandbox-group/OpenSandbox/blob/main/sdks/mcp/sandbox/python/README.md).
 
+The MCP server does not need `OPEN_SANDBOX_API_KEY`. It sends the key to the
+OpenSandbox server, so it needs a key only when that server has an API key
+set. For the local server above, which has no API key, use:
+
+```bash
+opensandbox-mcp --domain localhost:8080 --protocol http
+```
+
+If the server has an API key (`server.api_key` or `OPENSANDBOX_SERVER_API_KEY`),
+give the same key to the MCP server with `--api-key` or `OPEN_SANDBOX_API_KEY`.
+
 ## More information
 
 - [OpenSandbox website](https://open-sandbox.ai)
