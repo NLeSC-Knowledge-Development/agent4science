@@ -49,7 +49,9 @@ nav:
     - Agent skills: agent101/agent-skills.md
     - MCP: agent101/mcp.md
     - RAG: agent101/rag.md
-    - Sandbox: agent101/sandbox.md
+    - Sandbox:
+      - Overview: agent101/sandbox.md
+      - Docker Sandboxes: agent101/docker-sandbox.md
   - Tutorials:
     - Run Ollama on SURF Research Cloud: tutorials/ollama-surf.md
   - Demos:
