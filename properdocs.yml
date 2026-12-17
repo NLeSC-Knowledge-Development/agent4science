@@ -41,11 +41,11 @@ markdown_extensions:
 nav:
   # - Home: index.md
   - Agent 101:
-    - What is AI agent?: agent101/what-is-AI-agent.md
-    - What is LLM? : agent101/what-is-llm.md
+    - What is an AI agent?: agent101/what-is-AI-agent.md
+    - What is an LLM? : agent101/what-is-llm.md
     - Open LLM models: agent101/open-llm-models.md
     - LLM inference engines: agent101/llm-inference-engines.md
-    - What is harness?: agent101/what-is-harness.md
+    - What is a harness?: agent101/what-is-harness.md
     - Agent skills: agent101/agent-skills.md
     - MCP: agent101/mcp.md
     - RAG: agent101/rag.md
@@ -54,5 +54,6 @@ nav:
       - Docker Sandboxes: agent101/docker-sandbox.md
   - Tutorials:
     - Run Ollama on SURF Research Cloud: tutorials/ollama-surf.md
+    - Build a RAG in one script: tutorials/rag-demo.md
   - Demos:
     - PROBE: demos/probe.md

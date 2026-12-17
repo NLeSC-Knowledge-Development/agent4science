@@ -1,2 +1,3 @@
 .venv/
 site/
+examples/rag-demo/.rag_cache/
