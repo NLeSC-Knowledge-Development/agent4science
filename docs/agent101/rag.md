@@ -71,6 +71,7 @@ These points are taken from lessons learned during the [Portable RAG](https://gi
   per collection.
 
 For Document extraction see:
+
 - Document Extractors such as [PyMuPDF](https://pymupdf.io/) (very fast, medium accuracy), [Marker](https://github.com/datalab-to/marker) (slower, more accurate), or [Docling](https://github.com/docling-project/docling) (best accuracy, slow) 
 - Visual Language Models such as [Qwen2.5-VL-7B](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct)
 - Fine-tuned OCR VLMs such as [SuryaOCR](https://github.com/datalab-to/surya) or [ChandraOCR v2](https://github.com/datalab-to/chandra)
@@ -188,10 +189,6 @@ describes them in detail; these are the most important ones for RAG:
   is close to the original
   ([Morris et al., 2023](https://arxiv.org/abs/2310.06816)). Protect a vector
   database as well as the documents it was built from.
-- **Access control:** the retriever returns any chunk that matches the
-  question, also to users who must not see that document. In a system for
-  several users, filter the chunks by permission *before* they reach the LLM.
-  See [vector and embedding weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/).
 - **Unsafe index files:** some vector stores save their data with Python's
   `pickle`, which can run code when it loads a file
   ([Python documentation](https://docs.python.org/3/library/pickle.html)).
